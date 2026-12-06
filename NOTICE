@@ -1,0 +1,59 @@
+nibarcan
+Copyright 2026 krvpt
+
+This product is a modified version of nib v0.4.1
+(https://github.com/Chromadera/nib/tree/v0.4.1), Copyright 2026 Nib Contributors,
+licensed under the Apache License 2.0. nibarcan removed nib's tests, developer
+scripts, benchmark reports and GitHub templates, and changed or added the files below.
+
+Files changed from nib v0.4.1:
+  .gitignore
+  CMakeLists.txt
+  README.md
+  include/dflash2_mtp.h
+  include/dspark_mtp.h
+  include/dspark_mtp_kernels.h
+  include/inkling_engine.h
+  include/kernels_decode_fused.h
+  include/kernels_step7h_fused.h
+  include/kernels_verify_batch.h
+  include/nib_arch.h
+  include/sparse_global.h
+  src/dflash2_mtp.cpp
+  src/dspark_mtp.cpp
+  src/engine.cpp
+  src/engine.hpp
+  src/kernels_core.hip
+  src/kernels_decode_fused.hip
+  src/kernels_dspark_mtp.hip
+  src/kernels_fa_decode_v2.hip
+  src/kernels_fa_decode_v4.hip
+  src/kernels_fa_relbias.hip
+  src/kernels_gemv_soa.hip
+  src/kernels_moe_iq.hip
+  src/kernels_mtp_verify.hip
+  src/kernels_sparse_global.hip
+  src/kernels_step7h_fused.hip
+  src/kernels_step7i_fused.hip
+  src/kernels_step7j_fdot2.hip
+  src/kernels_verify_batch.hip
+  src/kernels_wmma_fp8_iq_rdna4.hip
+  src/kernels_wmma_fp8_rdna4.hip
+  src/kernels_wmma_prefill.hip
+  src/main.cpp
+  src/server.cpp
+
+Files added by nibarcan:
+  assets/ladder-dark.png
+  assets/ladder-light.png
+  include/kernels_moe_dec2.h
+  include/nib_chain.h
+  include/nib_direct.h
+  include/nib_dpp_shfl.h
+  include/nib_exp_graph.h
+  run.sh
+  setup.sh
+  src/kernels_moe_dec2.hip
+
+nibarcan reimplements ideas from Arcan (https://github.com/Azcar15/Arcan),
+Copyright (c) 2026 Azcar15, MIT License. No Arcan source code is included.
