@@ -1,12 +1,12 @@
 # nibarcan
 
-A faster fork of [nib](https://github.com/Chromadera/nib) for running the Inkling 2 Mini language model on your own AMD GPU. Chat in the browser, or connect any OpenAI-compatible app.
+A fork of [nib](https://github.com/Chromadera/nib) for running Inkling 2 Mini on an AMD RX 7900 XTX.
 
 ## Requirements
 
 - Linux with [ROCm](https://rocm.docs.amd.com/projects/install-on-linux/en/latest/) installed (`setup.sh` tells you what to install if it is missing)
 - AMD Radeon RX 7900 XTX (other RDNA3 or RDNA4 cards with 20 GB or more may work, but are untested)
-- 19 GB of free disk space
+- 20 GB of free disk space
 
 ## Install and run
 
